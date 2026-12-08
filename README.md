@@ -1,16 +1,58 @@
-## Hi there 👋
+Olá, eu sou Gabriel Costa 👋
+Sou estudante de Administração no Instituto Mauá de Tecnologia, apaixonado por tecnologia, dados, automação e Inteligência Artificial. Busco transformar desafios de negócio em soluções práticas por meio da análise de dados, automação de processos e uso estratégico da tecnologia.
 
-<!--
-**gabrielyudicosta-svg/gabrielyudicosta-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Áreas de Interesse
+Inteligência Artificial Generativa
+Automação de Processos
+Análise de Dados
+Business Intelligence
+Customer Experience (CX)
+Transformação Digital
+Engenharia de Prompt
+Soluções orientadas por dados
+🛠️ Tecnologias e Ferramentas
+Linguagens
+Python
+Java (em aprendizado)
+Inteligência Artificial e Automação
+Microsoft Copilot
+Google Gemini
+n8n
+Langflow
+Dados e Analytics
+Excel
+Power BI
+Análise de Indicadores
+Visualização de Dados
+Ferramentas
+Git
+GitHub
+Microsoft 365
+PowerPoint
+Word
+💡 Projeto em Destaque
+Holy Temaki AI Assistant
+Projeto desenvolvido com o objetivo de criar um assistente inteligente capaz de compreender as necessidades dos clientes e recomendar produtos de forma consultiva e personalizada.
 
-Here are some ideas to get you started:
+Principais desafios abordados:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Entendimento das preferências dos usuários
+Recomendações personalizadas utilizando IA
+Simulação de aplicações reais de Inteligência Artificial em negócios
+Melhoria da experiência do cliente através da tecnologia
+📚 Atualmente Estudando
+Inteligência Artificial Generativa
+RAG (Retrieval-Augmented Generation)
+Automação com n8n
+Python para Análise de Dados
+Desenvolvimento Java
+Engenharia de Prompt
+🎯 Objetivo Profissional
+Construir uma carreira em tecnologia atuando com Dados, Inteligência Artificial e Automação, contribuindo para a resolução de problemas reais e apoiando a tomada de decisão através de soluções inovadoras.
+
+📫 Vamos nos conectar?
+Estou sempre aberto para conversar sobre tecnologia, IA, automação, análise de dados e inovação.
+
+LinkedIn: www.linkedin.com/in/gabriel-costga
+GitHub: github.com/gabrielyudicosta-svg
+⭐ Obrigado por visitar meu perfil!
