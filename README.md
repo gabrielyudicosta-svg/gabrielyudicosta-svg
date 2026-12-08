@@ -1,6 +1,6 @@
 # Olá, eu sou Gabriel Costa 👋
 
-Sou estudante de **Administração** no **Instituto Mauá de Tecnologia**, apaixonado por tecnologia, dados, automação e Inteligência Artificial.
+Sou estudante de **Administração** na **Universidade De São Caetano do Sul**, apaixonado por tecnologia, dados, automação e Inteligência Artificial.
 
 Busco transformar desafios de negócio em soluções práticas por meio da análise de dados, automação de processos e uso estratégico da tecnologia.
 
